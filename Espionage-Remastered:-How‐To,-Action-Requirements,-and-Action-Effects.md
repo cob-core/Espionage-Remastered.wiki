@@ -27,18 +27,21 @@ Once their relation drops below -50, the target country will start 'Independence
 ### 3. Send Advisors
 **Requires Empiricism.**  
 **Must be a Great Power to Use.**
+**Can be requested by lesser powers.**
 
 For a weekly cost, it has a 1.25% chance each month to trigger an event which for another additional sum sends an advisor the country which provides that country with +100% production technology spread for 2 years.
 
 ### 4. Send Military Attache
 **Requires Empiricism.**  
 **Must be a Great Power to Use.**
+**Can be requested by lesser powers.**
 
 For a weekly cost, it has a 1.25% chance each month to trigger an event which for another additional sum sends an advisor the country which provides that country with +100% military technology spread for 2 years.
 
 ### 5. Cultural Exchange
 **Requires Empiricism.**  
 **Must be a Great Power to Use.**
+**Can be requested by lesser powers.**
 
 For a weekly cost, it has a 1.25% chance each month to trigger an event which for another additional sum sends an advisor the country which provides that country with +100% society technology spread for 2 years.
 
