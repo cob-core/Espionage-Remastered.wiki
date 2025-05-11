@@ -83,3 +83,9 @@ Opens up opportunity to support the freedom of slaves.
 
 For a cost, you can attempt to support slaves' political power in the target country, as well as offer them opportunity upon your shores.
 ...Maybe the best way of importing labour?
+
+### 12. Steal Technology
+**Requires Rationalism.**  
+Opens up opportunity to steal technology and catch up with those greater.
+
+Maybe it's time for a new world order?
